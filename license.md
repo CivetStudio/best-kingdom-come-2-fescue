@@ -197,4 +197,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Kingdom Come: Deliverance II · Updated 2026-12-05 · Shared under the MIT License*
+*Kingdom Come: Deliverance II · Updated 2026-12-06 · Shared under the MIT License*
